@@ -41,17 +41,30 @@ export const VETERANS_DAY_PROMO: Promo = {
 export const BLACK_FRIDAY_PROMO: Promo = {
   id:        "blackfriday2026",
   start:     new Date("2026-11-12T00:00:00-05:00"),
-  end:       new Date("2026-12-23T23:59:59-05:00"),
+  // Birch's claim deadline was Nov 27; the Christmas promo takes over Nov 30.
+  end:       new Date("2026-11-29T23:59:59-05:00"),
   headline:  "Black Friday Gold Bonus",
   body:      "Free 1-gram gold bar for every $20,000 in qualifying precious metals — IRAs and physical delivery both eligible. Customers must claim eligibility by Nov 27.",
-  badge:     "Limited offer · claim by Nov 27",
+  badge:     "Limited offer · ended Nov 27",
   emoji:     "🥇",
-  dateLabel: "Nov 12 – Dec 23",
+  dateLabel: "Nov 12 – Nov 27",
   urlId:     "75",
 };
 
+export const CHRISTMAS_PROMO: Promo = {
+  id:        "christmas2026",
+  start:     new Date("2026-11-30T00:00:00-05:00"),
+  end:       new Date("2026-12-23T23:59:59-05:00"),
+  headline:  "Christmas Silver Bar Promotion",
+  body:      "Free 1 oz silver bar for every $10,000 in qualifying precious metals — IRAs and physical delivery both eligible. Christmas-themed bars while supplies last.",
+  badge:     "Limited offer · ends Dec 23",
+  emoji:     "🎄",
+  dateLabel: "Nov 30 – Dec 23",
+  urlId:     "78", // HasOffers "Christmas 2026 Promo (11/30 - 12/23/26)"
+};
+
 /** All promos in priority order — first active one wins. */
-const ALL_PROMOS: Promo[] = [BLACK_FRIDAY_PROMO, VETERANS_DAY_PROMO, AMERICA_250_PROMO];
+const ALL_PROMOS: Promo[] = [CHRISTMAS_PROMO, BLACK_FRIDAY_PROMO, VETERANS_DAY_PROMO, AMERICA_250_PROMO];
 
 /** Returns the currently active promo, or null if none is running. */
 export function activePromo(): Promo | null {
