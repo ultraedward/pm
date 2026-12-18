@@ -75,7 +75,7 @@ const metalsFaq: FaqItem[] = [
       <p>
         The unit of weight used for precious metals worldwide. One troy ounce ={" "}
         <strong className="text-white">31.1035 grams</strong>. A standard avoirdupois ounce (food, everyday
-        items) is only 28.3495 g — about 9.7% lighter. When any dealer or price quote says "per ounce" for
+        items) is only 28.3495 g — a troy ounce is about 9.7% heavier. When any dealer or price quote says "per ounce" for
         gold or silver, they always mean a troy ounce.
       </p>
     ),

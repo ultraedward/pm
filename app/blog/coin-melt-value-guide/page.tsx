@@ -202,7 +202,7 @@ export default function CoinMeltValueGuidePage() {
             <div className="bg-gray-900 border border-amber-900/40 rounded-xl p-5 font-mono text-sm text-gray-300 space-y-2">
               <p><span className="text-amber-400">Pure metal content (troy oz)</span> × spot price = melt value</p>
               <p className="text-gray-500 pt-2 font-sans text-xs">
-                Example: 1 American Gold Eagle = 1.000 ozt gold × $3,300/ozt spot = $3,300 melt value
+                Example: 1 American Gold Eagle = 1.000 ozt gold × $3,000/ozt spot = $3,000 melt value
               </p>
             </div>
             <p className="text-gray-300 leading-relaxed mt-4">
@@ -303,8 +303,10 @@ export default function CoinMeltValueGuidePage() {
                 <h3 className="text-lg font-semibold text-amber-400 mb-2">When you buy</h3>
                 <p className="text-gray-300 leading-relaxed text-sm">
                   Dealers add a premium over melt to cover minting costs, shipping, and margin.
-                  Premiums range from 2–5% on common bullion coins to 10%+ on fractional sizes or
-                  scarcer mints. Our{" "}
+                  Premiums vary by coin and market conditions: typically a few percent over spot on gold
+                  bullion coins, a noticeably higher percentage on silver coins like the American Silver Eagle
+                  (fabrication cost is roughly fixed per coin, so it weighs more on cheaper metal), and more
+                  on fractional sizes or scarcer mints. Our{" "}
                   <Link href="/compare" className="text-amber-400 hover:text-amber-300 underline underline-offset-2 transition-colors">
                     dealer comparison page
                   </Link>{" "}
@@ -330,7 +332,7 @@ export default function CoinMeltValueGuidePage() {
               Melt value is a <em>floor</em>, not a ceiling. Rarity, mintage, condition, and historical
               demand can push a coin&apos;s actual worth far above its raw metal content — sometimes by
               orders of magnitude. A common-date Morgan Dollar in worn condition might trade close to
-              its $0.77 ozt of silver melt value plus a modest premium. The same coin in a low-mintage
+              its 0.77 ozt of silver melt value plus a modest premium. The same coin in a low-mintage
               year and uncirculated condition can sell for hundreds or thousands of dollars to
               collectors, with the silver content being almost irrelevant to the price.
             </p>

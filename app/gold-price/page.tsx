@@ -146,7 +146,7 @@ const jsonLd = {
           "name": "What is the difference between gold spot price and gold coin price?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The spot price is the raw market price for pure gold at this moment. When you buy a gold coin from a dealer, you pay the spot price plus a premium. For common government-minted coins like American Gold Eagles or Canadian Gold Maple Leafs, single-coin premiums typically run $150–$220 per ounce above spot — roughly 4–5% at current price levels. Premiums are lower on bars and when buying in larger quantities. Use lode.rocks/compare to see current premiums verified across major dealers.",
+            "text": "The spot price is the raw market price for pure gold at this moment. When you buy a gold coin from a dealer, you pay the spot price plus a premium. For common government-minted coins like American Gold Eagles or Canadian Gold Maple Leafs, single-coin premiums typically run about 4–7% above spot. Premiums are lower on bars and when buying in larger quantities. Use lode.rocks/compare to see current premiums verified across major dealers.",
           },
         },
         {
@@ -362,9 +362,10 @@ export default async function GoldPricePage() {
                   Gold&rsquo;s spot price is set continuously by global futures markets, primarily{" "}
                   <strong className="text-white">COMEX</strong> in New York and the{" "}
                   <strong className="text-white">London Bullion Market Association (LBMA)</strong>, which
-                  publishes a benchmark twice daily. Unlike silver, gold&rsquo;s demand is overwhelmingly
-                  investment-driven — central banks, ETFs, coins, and bars account for most price movement.
-                  Industrial demand (electronics, dentistry, aerospace) is a smaller share.
+                  publishes a benchmark twice daily. Unlike silver, gold&rsquo;s demand is mostly monetary and
+                  decorative — jewelry, central-bank buying, and investment (ETFs, coins, and bars) make up the
+                  bulk of it, and investment flows drive most price swings. Industrial demand (electronics,
+                  dentistry, aerospace) is a much smaller share.
                 </p>
                 <p>
                   The two most powerful macro drivers are{" "}
@@ -382,7 +383,7 @@ export default async function GoldPricePage() {
                 <h3 className="text-base font-bold text-white">How to convert gold price to grams and kilos</h3>
                 <p>
                   Gold spot price is always quoted in US dollars per troy ounce. One troy ounce equals
-                  31.1035 grams — about 10% heavier than a standard avoirdupois ounce (28.35g). To get
+                  31.1035 grams — about 9.7% heavier than a standard avoirdupois ounce (28.35g). To get
                   the per-gram price, divide by 31.1035. To get the per-kilogram price, multiply by
                   32.1507 (the number of troy ounces in a kilogram).
                 </p>
@@ -404,8 +405,8 @@ export default async function GoldPricePage() {
                   market rate for refined .999+ gold. Dealers charge a{" "}
                   <strong className="text-white">premium over spot</strong> that covers minting,
                   distribution, and their margin. For common government-minted coins like American Gold
-                  Eagles or Canadian Gold Maple Leafs, single-coin premiums currently run roughly
-                  roughly $150–$250 per ounce above spot — approximately 4–6% at today&rsquo;s price levels. Gold
+                  Eagles or Canadian Gold Maple Leafs, single-coin premiums typically run about
+                  4–7% above spot. Gold
                   bars carry lower premiums than coins. Buying in larger quantities (kilo bars, for
                   example) often reduces the per-ounce cost further.
                 </p>

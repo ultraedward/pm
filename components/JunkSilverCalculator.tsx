@@ -20,10 +20,10 @@ const JUNK_COINS: CoinSpec[] = [
 ];
 
 const CANADIAN_COINS: CoinSpec[] = [
-  { id: "can_dime",  name: "Canadian Dime",          note: "pre-1968 · 80% silver",                            asw: 0.06000, face: 0.10 },
-  { id: "can_qtr",   name: "Canadian Quarter",       note: "pre-1968 · 80% silver",                            asw: 0.15000, face: 0.25 },
-  { id: "can_half",  name: "Canadian Half Dollar",   note: "pre-1968 · 80% silver",                            asw: 0.30000, face: 0.50 },
-  { id: "can_dollar",name: "Canadian Dollar",        note: "pre-1968 · 80% silver",                            asw: 0.60000, face: 1.00 },
+  { id: "can_dime",  name: "Canadian Dime",          note: "1920–1967 · 80% silver",                            asw: 0.06000, face: 0.10 },
+  { id: "can_qtr",   name: "Canadian Quarter",       note: "1920–1967 · 80% silver",                            asw: 0.15000, face: 0.25 },
+  { id: "can_half",  name: "Canadian Half Dollar",   note: "1920–1967 · 80% silver",                            asw: 0.30000, face: 0.50 },
+  { id: "can_dollar",name: "Canadian Dollar",        note: "1920–1967 · 80% silver",                            asw: 0.60000, face: 1.00 },
 ];
 
 function fmt(n: number) {

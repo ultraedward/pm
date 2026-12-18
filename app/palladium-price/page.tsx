@@ -130,7 +130,7 @@ const jsonLd = {
           "name": "Why did palladium prices spike so dramatically?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Palladium prices surged from around $500/oz in 2016 to nearly $3,000/oz in early 2022 due to a sustained supply deficit. Palladium is primarily used in gasoline catalytic converters, and tightening global auto emissions standards drove record demand at a time when mine supply — concentrated in Russia and South Africa — was constrained. After peaking in 2022, prices fell sharply as EV adoption reduced gasoline vehicle sales and automakers worked down inventories.",
+            "text": "Palladium prices surged from around $500/oz in 2016 to above $3,000/oz in 2022 due to a sustained supply deficit. Palladium is primarily used in gasoline catalytic converters, and tightening global auto emissions standards drove record demand at a time when mine supply — concentrated in Russia and South Africa — was constrained. After peaking in 2022, prices fell sharply as EV adoption reduced gasoline vehicle sales and automakers worked down inventories.",
           },
         },
         {
@@ -154,7 +154,7 @@ const jsonLd = {
           "name": "How does palladium compare to platinum?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Palladium and platinum are closely related platinum-group metals (PGMs) with overlapping but distinct uses. Palladium dominates in gasoline catalytic converters; platinum is used in diesel catalysts and hydrogen fuel cells. Palladium dramatically outperformed platinum from 2016–2022 due to the diesel-to-gasoline shift in global auto markets. Since 2022, palladium has corrected while platinum has held more stable. Both metals are tracked live on the Lode homepage.",
+            "text": "Palladium and platinum are closely related platinum-group metals (PGMs) with overlapping but distinct uses. Palladium dominates in gasoline catalytic converters; platinum is used in diesel catalysts and hydrogen fuel cells. Palladium dramatically outperformed platinum from 2016–2022 due to the diesel-to-gasoline shift in global auto markets. Since 2022, palladium has corrected sharply, and platinum has recently outperformed it. Both metals are tracked on the Lode homepage (futures-based, refreshed daily).",
           },
         },
         {
@@ -380,7 +380,7 @@ export default async function PalladiumPricePage() {
                   US — increased the amount of palladium required per vehicle throughout the 2010s,
                   driving sustained demand growth even as production volumes were relatively flat.
                   This mismatch between supply and demand produced the dramatic price spike from
-                  ~$500/oz in 2016 to nearly $3,000/oz in 2022.
+                  ~$500/oz in 2016 to above $3,000/oz in 2022.
                 </p>
               </div>
 

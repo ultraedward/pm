@@ -196,7 +196,7 @@ export default async function ComparePage() {
             </span>
             <span className="text-gray-700">·</span>
             <span>
-              Dealer premiums {source === "worker" ? "updated" : "last verified"}{" "}
+              Dealer premiums {source === "worker" ? "updated" : "last reviewed"}{" "}
               <span className="text-gray-300">{fmtPremiumsReviewed(lastReviewed)}</span>
             </span>
           </div>

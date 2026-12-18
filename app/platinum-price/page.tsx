@@ -138,7 +138,7 @@ const jsonLd = {
           "name": "Why is platinum sometimes cheaper than gold?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Platinum and gold prices are determined by different supply and demand dynamics. Platinum is rarer than gold in the Earth's crust — about 30 times rarer — but its price is driven more by industrial demand (especially automotive catalysts) than investment demand. When auto production slows or diesel vehicle adoption falls, platinum demand weakens and its price can drop below gold. Historically platinum traded at a premium to gold; the reversal since 2015 is primarily due to the decline of diesel vehicles in Europe, where catalytic converters for diesel engines use platinum.",
+            "text": "Platinum and gold prices are determined by different supply and demand dynamics. Platinum is far rarer than gold in terms of annual mine output — roughly 15–20 times less is produced each year — but its price is driven more by industrial demand (especially automotive catalysts) than investment demand. When auto production slows or diesel vehicle adoption falls, platinum demand weakens and its price can drop below gold. Historically platinum traded at a premium to gold; the reversal since 2015 is primarily due to the decline of diesel vehicles in Europe, where catalytic converters for diesel engines use platinum.",
           },
         },
         {
@@ -146,7 +146,7 @@ const jsonLd = {
           "name": "What drives the platinum price?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Roughly 35–40% of annual platinum demand comes from catalytic converters — primarily in diesel vehicles, where platinum is the key active metal, and increasingly in hydrogen fuel cells. (Gasoline catalytic converters use palladium, not platinum.) South Africa produces roughly 70–75% of global platinum supply, so labor disputes, electricity shortages at mines, and the rand/dollar exchange rate can all move the platinum price significantly. Investment demand (ETFs, coins, bars) and jewelry — especially in Japan and China — make up most of the remainder.",
+            "text": "Roughly 35–40% of annual platinum demand comes from catalytic converters — primarily in diesel vehicles, where platinum is the key active metal, and increasingly in hydrogen fuel cells. (Gasoline catalytic converters rely mainly on palladium, with smaller amounts of platinum and rhodium.) South Africa produces roughly 70–75% of global platinum supply, so labor disputes, electricity shortages at mines, and the rand/dollar exchange rate can all move the platinum price significantly. Investment demand (ETFs, coins, bars) and jewelry — especially in Japan and China — make up most of the remainder.",
           },
         },
         {
@@ -371,7 +371,7 @@ export default async function PlatinumPricePage() {
                   15–20 times smaller than gold by weight each year. Its price is driven by a split between{" "}
                   <strong className="text-white">industrial demand</strong> and{" "}
                   <strong className="text-white">investment demand</strong>, with industry (primarily
-                  automotive catalysts) typically accounting for 35–45% of total consumption.
+                  automotive catalysts) typically accounting for roughly 35–40% of total consumption.
                 </p>
                 <p>
                   Because <strong className="text-white">South Africa</strong> produces roughly 70–75% of
@@ -388,8 +388,8 @@ export default async function PlatinumPricePage() {
                   For most of modern history, platinum traded at a premium to gold — sometimes 2× or
                   higher. That reversed around 2015 and gold has commanded a higher price ever since.
                   The primary culprit is the collapse of diesel vehicle adoption in Europe following
-                  the Volkswagen emissions scandal in 2015. Diesel catalytic converters use platinum;
-                  gasoline converters use palladium. As diesel lost market share, platinum demand from
+                  the Volkswagen emissions scandal in 2015. Diesel catalytic converters rely on platinum;
+                  gasoline converters rely mainly on palladium. As diesel lost market share, platinum demand from
                   auto manufacturers fell sharply. Gold, meanwhile, surged on investment demand
                   throughout the late 2010s and 2020s.
                 </p>

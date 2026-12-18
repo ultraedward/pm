@@ -34,7 +34,7 @@ const COMPANY_CTAS: Record<string, { card: string | null; deepdive: string | nul
 };
 
 // ── Last reviewed date ─────────────────────────────────────────────────────
-const LAST_REVIEWED = "2026-09-16";
+const LAST_REVIEWED = "2026-12-18";
 
 function fmtReviewed(iso: string): string {
   const d = new Date(`${iso}T12:00:00Z`);
@@ -113,7 +113,7 @@ const jsonLd = {
           "name": "How much do I need to open a Gold IRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Minimums vary by company. Birch Gold Group accepts accounts from $10,000. Noble Gold starts at $20,000. Goldco starts at $25,000. Augusta Precious Metals requires $50,000 but waives first-year fees on accounts over that threshold. Most companies work best for rollovers of existing retirement accounts (401k, 403b, TSP, IRA) rather than new cash contributions.",
+            "text": "Minimums vary by company. Birch Gold Group lists a $5,000 minimum (it can vary). Noble Gold lists $20,000. Goldco lists $25,000. Augusta Precious Metals lists a $50,000 standard minimum initial purchase. Confirm current minimums with each company. Most companies work best for rollovers of existing retirement accounts (401k, 403b, TSP, IRA) rather than new cash contributions.",
           },
         },
         {
@@ -137,7 +137,7 @@ const jsonLd = {
           "name": "What happens when I request Augusta's free Gold & Silver IRA Info Kit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You receive Augusta's 2026 Gold & Silver IRA Info Kit — a four-guide decision toolkit covering how gold and silver IRAs work, why Americans hold physical metals, how to vet a gold company, and why Augusta is rated America's top gold IRA company. You'll then be offered a complimentary one-on-one web conference with an Augusta education director, a specialist who reviews your specific account type. Education directors are not commissioned salespeople and are paid regardless of whether you open an account. There is no obligation at any step.",
+            "text": "You receive Augusta's Gold & Silver IRA Info Kit, a set of guides on how gold and silver IRAs work. Submitting the form also authorizes Augusta to contact you by phone, text, or email. Augusta also offers a one-on-one web conference with its education team, which it requires before purchase. Augusta states its educators are salaried and do not earn sales commissions. Augusta is a paid Lode partner.",
           },
         },
       ],
@@ -150,30 +150,31 @@ const COMPANIES = [
   {
     id:          "augusta",
     name:        "Augusta Precious Metals",
-    tagline:     "Best overall — highest-rated, most transparent",
-    verdict:     "The strongest all-round choice: consistently high ratings, lifetime account support, and transparent pricing.",
-    bestFor:     "Investors rolling over $50k+ who want hands-on education and a dedicated account team",
-    bestForShort: "$50k+ rollover, hands-on support",
+    tagline:     "Education-first — best for $50k+ rollovers",
+    verdict:     "A strong fit for larger rollovers if you want a structured education process before buying. Strong BBB and Trustpilot ratings; $50,000 standard minimum.",
+    bestFor:     "Investors rolling over $50k+ who want a structured education process before buying",
+    bestForShort: "$50k+ rollover, education-first",
     founded:     2012,
     minimum:     "$50,000",
-    setupFee:    "Waived first year",
-    annualFees:  "$180–$200/yr",
-    custodian:   "Equity Trust, Kingdom Trust",
-    storage:     "Delaware Depository, Brinks",
+    setupFee:    "$50 (one-time)",
+    annualFees:  "$235/yr ($285 first year)",
+    custodian:   "Equity Trust",
+    storage:     "Delaware Depository",
     bbb:         "A+",
-    google:      "4.9 / 5",
-    trustpilot:  "4.9 / 5",
-    moneyMag:    "Best Overall",
+    google:      "—",
+    trustpilot:  "4.8 / 5",
+    moneyMag:    "Best for Educational Resources",
     affiliate:   true,
     pros: [
-      "Education directors are paid to educate, not sell — no commissioned salespeople, ever",
-      "Free one-on-one web conference with a Harvard-trained economic analyst before you commit",
-      "A+ BBB rating · Fees disclosed in writing before you open",
-      "Lifetime support — same dedicated account agent from opening through retirement",
+      "Augusta says its educators are salaried and earn no sales commissions",
+      "Web conference led by its Director of Education, who Augusta says is a member of Harvard Business School's business analytics program",
+      "A+ BBB rating (accredited since 2015) · Published fee schedule: $50 setup, $235/yr after year one",
+      "Augusta says it may cover eligible custodian and storage fees for qualifying accounts",
     ],
     cons: [
       "$50,000 minimum — not suitable for smaller rollover accounts",
-      "Focuses on premium coins over bullion bars, which carry higher per-ounce premiums",
+      "Product pricing is not published on its site (per Money) and a dealer margin applies to purchases",
+      "Buying and selling spread applies — Augusta targets about 5% on qualifying buybacks, not guaranteed",
     ],
   },
   {
@@ -185,13 +186,13 @@ const COMPANIES = [
     bestForShort: "$25k–$50k rollover, first-timers",
     founded:    2006,
     minimum:    "$25,000",
-    setupFee:   "$50",
-    annualFees: "$175–$225/yr",
+    setupFee:   "Varies — confirm with Goldco",
+    annualFees: "Varies — confirm with Goldco",
     custodian:  "Equity Trust, STRATA Trust",
     storage:    "Delaware Depository, Brinks",
     bbb:        "A+",
-    google:     "4.8 / 5",
-    trustpilot: "4.8 / 5",
+    google:     "—",
+    trustpilot: "4.4 / 5",
     moneyMag:   null,
     affiliate:  false,
     pros: [
@@ -207,44 +208,41 @@ const COMPANIES = [
   {
     id:         "birch",
     name:       "Birch Gold Group",
-    tagline:    "Lowest minimum — best for accounts under $50k",
-    verdict:    "The most accessible entry point with a $10k minimum and the longest track record in the category. Strong choice if your rollover is under the $50k Augusta threshold.",
-    bestFor:    "Investors starting with $10,000–$50,000 or rolling over a smaller retirement account",
-    bestForShort: "$10k–$50k rollover, longest track record",
-    founded:    2003,
-    minimum:    "$10,000",
-    setupFee:   "$50 + $30 wire transfer",
-    annualFees: "$200/yr",
-    custodian:  "Equity Trust (works with any custodian)",
-    storage:    "Delaware Depository, Brinks, IDS (TX, LA, NYC)",
+    tagline:    "Lower minimum — best for accounts under $50k",
+    verdict:    "The most accessible entry point, with a listed minimum of $5,000 (it can vary). Strong choice if your rollover is under Augusta's $50k minimum.",
+    bestFor:    "Investors starting with $5,000–$50,000 or rolling over a smaller retirement account",
+    bestForShort: "$5k–$50k rollover",
+    founded:    "—",
+    minimum:    "$5,000",
+    setupFee:   "Varies by custodian",
+    annualFees: "~$235/yr (average, per Birch)",
+    custodian:  "Equity Trust or GoldStar Trust",
+    storage:    "Delaware Depository, Brinks, IDS, Texas Precious Metals Depository",
     bbb:        "A+",
-    google:     "4.8 / 5",
+    google:     "—",
     trustpilot: "4.7 / 5",
     moneyMag:   null,
     affiliate:  true,
     pros: [
-      "Lowest minimum in the category — $10,000 for both IRAs and cash purchases",
-      "Longest track record of the four companies we reviewed — operating since 2003",
-      "Up to $10,000 in free precious metals on qualified purchases · Buyback guarantee at no charge",
-      "First-year fees waived on accounts over $50,000",
-      "Six US storage locations — Delaware, Brinks, and IDS facilities in TX, LA, NYC, and CA",
+      "Lowest listed minimum of the four companies reviewed — $5,000 per Birch (can vary)",
+      "Birch says first-year fees are covered on IRA purchases over $50,000",
+      "Multiple US storage options — Delaware Depository, Brinks, IDS, and Texas Precious Metals Depository",
     ],
     cons: [
-      "Less structured pre-purchase education than Augusta",
-      "Customer service reviews more mixed at scale",
+      "Birch specialists are paid commissions (per Birch)",
     ],
   },
   {
     id:         "noble",
     name:       "Noble Gold",
-    tagline:    "Texas storage option — unique for US-based segregated storage",
+    tagline:    "Texas storage option — strong ratings, competitive fees",
     verdict:    "Worth considering if Texas-based storage matters to you. High ratings despite being newer — though less track record than Augusta or Birch.",
     bestFor:    "Investors who want Texas-based storage or a newer company with strong ratings",
     bestForShort: "Texas storage preference, $20k+",
-    founded:    2017,
+    founded:    2016,
     minimum:    "$20,000",
     setupFee:   "$80",
-    annualFees: "$150–$225/yr",
+    annualFees: "~$275–$285/yr (est.)",
     custodian:  "Equity Trust",
     storage:    "International Depository Services (Texas), Delaware Depository",
     bbb:        "A+",
@@ -253,12 +251,12 @@ const COMPANIES = [
     moneyMag:   null,
     affiliate:  false,
     pros: [
-      "Only major IRA company with Texas-based storage option",
+      "Texas-based storage option (International Depository Services, Dallas)",
       "High customer ratings despite being newer",
-      "Competitive fees",
+      "Published fee ranges (setup up to $80)",
     ],
     cons: [
-      "Founded 2017 — shorter track record than peers",
+      "Founded 2016 — shorter track record than peers",
       "Smaller selection of custodian partners",
     ],
   },
@@ -270,9 +268,7 @@ const TABLE_ROWS: { label: string; key: keyof typeof COMPANIES[0] }[] = [
   { label: "Minimum",     key: "minimum" },
   { label: "Annual fees", key: "annualFees" },
   { label: "BBB",         key: "bbb" },
-  { label: "Google",      key: "google" },
   { label: "Trustpilot",  key: "trustpilot" },
-  { label: "Founded",     key: "founded" },
 ];
 
 // ── Page ───────────────────────────────────────────────────────────────────
@@ -296,7 +292,7 @@ export default function GoldIraPage() {
             style={{ fontSize: "clamp(2rem, 5vw, 3rem)", letterSpacing: "-0.04em", lineHeight: "1.05" }}
           >
             Best Gold IRA Companies<br />
-            <span style={{ color: "var(--gold-bright)" }}>2026, ranked.</span>
+            <span style={{ color: "var(--gold-bright)" }}>2026, compared.</span>
           </h1>
           <p className="text-sm text-gray-400 max-w-xl leading-relaxed">
             A self-directed Gold IRA lets you hold physical gold and silver inside a tax-advantaged retirement account.
@@ -309,7 +305,7 @@ export default function GoldIraPage() {
             <span className="text-gray-700">·</span>
             <span>
               Some links on this page are affiliate links — Lode may earn a commission if you request a guide or open an account,
-              at no extra cost to you. Rankings are not influenced by affiliate relationships.
+              at no extra cost to you. Augusta Precious Metals and Birch Gold Group are paid partners; Goldco and Noble Gold are not. This relationship may influence which companies we feature and how prominently. Ratings shown come from third-party sources (BBB, Trustpilot, Money).
             </span>
           </div>
         </div>
@@ -353,8 +349,8 @@ export default function GoldIraPage() {
                     <span className="text-white font-semibold">{c.bbb}</span>
                   </span>
                   <span className="rounded-lg border border-white/5 bg-black/30 px-2.5 py-1">
-                    <span className="text-gray-500">⭐ </span>
-                    <span className="text-white font-semibold">{c.google}</span>
+                    <span className="text-gray-500">Trustpilot </span>
+                    <span className="text-white font-semibold">{c.trustpilot}</span>
                   </span>
                 </div>
 
@@ -445,9 +441,9 @@ export default function GoldIraPage() {
       <section className="px-4 sm:px-6 py-8">
         <div className="mx-auto max-w-3xl space-y-6">
           <div>
-            <p className="label mb-1">Our top pick</p>
+            <p className="label mb-1">Featured partner</p>
             <h2 className="text-2xl font-black tracking-tight text-white">Augusta Precious Metals</h2>
-            <p className="text-sm text-gray-500 mt-1">Best overall Gold IRA company — highest rated, most transparent</p>
+            <p className="text-sm text-gray-500 mt-1">Education-first Gold IRA company — best suited to $50k+ rollovers. Paid Lode partner.</p>
           </div>
 
           <div className="rounded-2xl border p-6 space-y-5" style={{ borderColor: "rgba(212,175,55,0.2)", background: "rgba(212,175,55,0.03)" }}>
@@ -455,10 +451,10 @@ export default function GoldIraPage() {
             <div className="flex flex-wrap gap-3">
               {[
                 { label: "BBB",         value: "A+ Accredited" },
-                { label: "Complaints",  value: "Zero on record" },
-                { label: "Google",      value: "4.9 / 5" },
-                { label: "Trustpilot",  value: "4.9 / 5" },
-                { label: "Money Mag",   value: "Best Overall" },
+                { label: "Complaints",  value: "1 in past 3 yrs (BBB)" },
+                { label: "Founded",     value: "2012" },
+                { label: "Trustpilot",  value: "4.8 / 5" },
+                { label: "Money",       value: "Best for Education" },
               ].map(({ label, value }) => (
                 <div key={label} className="rounded-xl border border-white/5 bg-black/30 px-3 py-2 text-center min-w-[80px]">
                   <p className="text-[10px] text-gray-500 uppercase tracking-wider">{label}</p>
@@ -475,12 +471,12 @@ export default function GoldIraPage() {
                   {
                     step: "1",
                     title: "Request the free Info Kit",
-                    desc: "Receive Augusta's 2026 Gold & Silver IRA Info Kit — four decision guides, no commitment, no sales call.",
+                    desc: "Receive Augusta's Gold & Silver IRA Info Kit. No obligation; submitting the form authorizes Augusta to contact you by phone or text.",
                   },
                   {
                     step: "2",
                     title: "One-on-one web conference",
-                    desc: "Augusta's Harvard-trained economic analyst walks you through IRS rules, eligible metals, and fee structure.",
+                    desc: "Augusta's education team (led by its Director of Education) walks you through IRS rules, eligible metals, and fees. Augusta requires this before purchase.",
                   },
                   {
                     step: "3",
@@ -490,7 +486,7 @@ export default function GoldIraPage() {
                   {
                     step: "4",
                     title: "Fund via rollover",
-                    desc: "Direct transfer from your 401k, 403b, or IRA. Typically completes in 5–10 business days, tax-free.",
+                    desc: "Direct transfer from your 401k, 403b, or IRA. Timing depends on your plan administrator. A direct rollover is generally tax-free when done correctly.",
                   },
                 ].map(({ step, title, desc }) => (
                   <div key={step} className="flex gap-3">
@@ -564,7 +560,7 @@ export default function GoldIraPage() {
             <div>
               <p className="label mb-1">Best for smaller rollovers</p>
               <h2 className="text-2xl font-black tracking-tight text-white">Birch Gold Group</h2>
-              <p className="text-sm text-gray-500 mt-1">Lowest minimum in the category — strong choice for accounts under $50k</p>
+              <p className="text-sm text-gray-500 mt-1">Lower listed minimum — strong choice for accounts under $50k. Paid Lode partner.</p>
             </div>
 
             <div className="rounded-2xl border p-6 space-y-5" style={{ borderColor: "rgba(212,175,55,0.15)", background: "rgba(212,175,55,0.02)" }}>
@@ -572,10 +568,8 @@ export default function GoldIraPage() {
               <div className="flex flex-wrap gap-3">
                 {[
                   { label: "BBB",        value: "A+ Accredited" },
-                  { label: "Founded",    value: "2003" },
-                  { label: "Google",     value: "4.8 / 5" },
                   { label: "Trustpilot", value: "4.7 / 5" },
-                  { label: "Minimum",    value: "$10,000" },
+                  { label: "Minimum",    value: "$5,000" },
                 ].map(({ label, value }) => (
                   <div key={label} className="rounded-xl border border-white/5 bg-black/30 px-3 py-2 text-center min-w-[80px]">
                     <p className="text-[10px] text-gray-500 uppercase tracking-wider">{label}</p>
@@ -589,10 +583,9 @@ export default function GoldIraPage() {
                 <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Why Birch Gold</p>
                 <ul className="space-y-2">
                   {[
-                    "Lowest minimum in the category — $10,000 for both IRAs and cash purchases",
-                    "Longest track record of the four companies we reviewed — operating since 2003",
-                    "Up to $10,000 in free precious metals on qualified purchases · Buyback guarantee at no charge",
-                    "Six US storage locations — Delaware, Brinks, and IDS facilities in TX, LA, NYC, and CA",
+                    "Lowest listed minimum of the four companies reviewed — $5,000 per Birch (can vary)",
+                    "Birch says first-year fees are covered on IRA purchases over $50,000",
+                    "Multiple US storage options — Delaware Depository, Brinks, IDS, and Texas Precious Metals Depository",
                   ].map((pro) => (
                     <li key={pro} className="flex items-start gap-2 text-sm text-gray-300">
                       <span className="text-amber-500 mt-0.5 flex-shrink-0">✓</span>
@@ -608,7 +601,6 @@ export default function GoldIraPage() {
                 <ul className="space-y-2">
                   {[
                     "Less structured pre-purchase education than Augusta — lighter materials before account opening",
-                    "Customer service reviews more mixed at scale than Augusta",
                   ].map((con) => (
                     <li key={con} className="flex items-start gap-2 text-sm text-gray-400">
                       <span className="text-gray-600 mt-0.5 flex-shrink-0">–</span>
@@ -661,7 +653,7 @@ export default function GoldIraPage() {
               <div className="flex items-start justify-between gap-2">
                 <div>
                   <p className="text-sm font-bold text-white">{c.name}</p>
-                  <p className="text-xs text-gray-500 mt-0.5">Est. {c.founded} · Min {c.minimum} · BBB {c.bbb} · ⭐ {c.google}</p>
+                  <p className="text-xs text-gray-500 mt-0.5">Min {c.minimum} · BBB {c.bbb} · Trustpilot {c.trustpilot}</p>
                 </div>
               </div>
               <p className="text-xs text-gray-400 leading-relaxed">{c.verdict}</p>
@@ -695,7 +687,7 @@ export default function GoldIraPage() {
                   "Rollover existing 401k, 403b, TSP, or IRA",
                   "Annual storage and custodian fees ($150–$300/yr)",
                   "Restricted access before age 59½ (penalties apply)",
-                  "Min. account sizes apply ($10k–$50k depending on company)",
+                  "Min. account sizes apply ($5k–$50k depending on company)",
                 ],
               },
               {
@@ -751,7 +743,7 @@ export default function GoldIraPage() {
             {[
               {
                 check: "Retirement account",
-                desc:  "You have a 401k, 403b, 457, TSP, or existing IRA you can roll over. Minimums start at $10,000.",
+                desc:  "You have a 401k, 403b, 457, TSP, or existing IRA you can roll over. Listed minimums start at $5,000.",
               },
               {
                 check: "Left your employer",
@@ -793,9 +785,9 @@ export default function GoldIraPage() {
               )}
               {BIRCH_ELIGIBILITY && (
                 <div className="rounded-2xl border border-white/5 bg-gray-950 p-6 space-y-3">
-                  <p className="label">Starting with $10k–$50k?</p>
+                  <p className="label">Starting with $5k–$50k?</p>
                   <p className="text-sm text-gray-400 leading-relaxed">
-                    Birch Gold has the lowest minimum in the category at $10,000 and the longest track record. Request a free info kit with no obligation.
+                    Birch Gold lists the lowest minimum of the four companies reviewed ($5,000, which can vary). Request a free info kit with no obligation.
                   </p>
                   <a
                     href={BIRCH_ELIGIBILITY}
@@ -825,7 +817,7 @@ export default function GoldIraPage() {
               },
               {
                 q: "How much do I need to open a Gold IRA?",
-                a: "Minimums vary by company. Birch Gold accepts accounts from $10,000. Noble Gold starts at $20,000. Goldco starts at $25,000. Augusta requires $50,000 but waives first-year fees on accounts over that threshold. Most of the value comes from rolling over an existing retirement account (401k, 403b, TSP, IRA) rather than making new cash contributions, which are capped at IRS annual limits.",
+                a: "Minimums vary by company. Birch Gold lists a $5,000 minimum (it can vary). Noble Gold lists $20,000. Goldco lists $25,000. Augusta lists a $50,000 standard minimum initial purchase. Confirm current minimums with each company. Most of the value comes from rolling over an existing retirement account (401k, 403b, TSP, IRA) rather than making new cash contributions, which are capped at IRS annual limits.",
               },
               {
                 q: "Can I roll over a 401k into a Gold IRA?",
@@ -837,15 +829,15 @@ export default function GoldIraPage() {
               },
               {
                 q: "What metals can go in a Gold IRA?",
-                a: "The IRS allows gold (≥99.5% pure), silver (≥99.9%), platinum (≥99.95%), and palladium (≥99.95%). Eligible coins include American Gold and Silver Eagles, Canadian Maple Leafs, and certain bars from approved refiners. Collectibles, numismatic coins, and jewelry are not allowed.",
+                a: "The IRS allows gold (≥99.5% pure), silver (≥99.9%), platinum (≥99.95%), and palladium (≥99.95%). American Eagle coins are also allowed by name even though American Gold Eagles are only 91.67% pure. Other eligible products include Canadian Maple Leafs and certain bars from approved refiners. Collectibles, numismatic coins, and jewelry are not allowed.",
               },
               {
                 q: "How are Gold IRA storage fees charged?",
-                a: "Most companies charge an annual storage fee of $100–$200, plus a custodian fee of $50–$100 per year. Some, like Augusta, waive the first year. Storage is either commingled (your metal pooled with others) or segregated (your specific bars and coins stored separately, typically slightly more expensive).",
+                a: "Annual costs are split between a custodian (administration) fee and a storage fee, and commonly total roughly $150–$300 or more per year depending on the company, account size, and storage type. Some companies waive first-year fees on larger accounts. Storage is either commingled (your metal pooled with others) or segregated (your specific bars and coins stored separately, typically slightly more expensive).",
               },
               {
                 q: "What happens when I request Augusta's free Gold & Silver IRA Info Kit?",
-                a: "You receive Augusta's 2026 Gold & Silver IRA Info Kit — a four-guide decision toolkit covering how gold and silver IRAs work, why Americans hold physical metals, how to vet a gold company, and why Augusta is rated America's top gold IRA company. You'll then be offered a complimentary one-on-one web conference with an Augusta education director, a specialist who reviews your specific account type and situation. Education directors are not commissioned salespeople; they're paid regardless of whether you open an account. There's no obligation at any step.",
+                a: "You receive Augusta's Gold & Silver IRA Info Kit, a set of guides on how gold and silver IRAs work. Submitting the form also authorizes Augusta to contact you by phone, text, or email. Augusta also offers a one-on-one web conference with its education team, which it requires before purchase. Augusta states its educators are salaried and do not earn sales commissions. Augusta is a paid Lode partner.",
               },
             ].map(({ q, a }) => (
               <div key={q} className="space-y-1" style={{ borderTop: "1px solid var(--border)", paddingTop: "1rem" }}>

@@ -131,7 +131,7 @@ const jsonLd = {
           "name": "What is the silver spot price per gram?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "To convert silver spot price per troy ounce to price per gram, divide by 31.1035 (the number of grams in a troy ounce). For example, if silver is $30.00 per troy ounce, it is $30.00 ÷ 31.1035 = $0.9643 per gram. Use the weight reference table on this page or the silver price per gram calculator at lode.rocks/gram for an interactive calculation.",
+            "text": "To convert silver spot price per troy ounce to price per gram, divide by 31.1035 (the number of grams in a troy ounce). For example, if silver is $30.00 per troy ounce, it is $30.00 ÷ 31.1035 = $0.9645 per gram. Use the weight reference table on this page or the silver price per gram calculator at lode.rocks/gram for an interactive calculation.",
           },
         },
         {
@@ -388,7 +388,7 @@ export default async function SilverPricePage() {
               <p>
                 Silver trades on two distinct demand bases simultaneously, which makes it more volatile than
                 gold. <strong className="text-white">Industrial demand</strong> accounts for roughly half of all
-                silver consumption — it is used in solar panels, EV batteries, electronics, medical equipment, and
+                silver consumption — it is used in solar panels, electronics, electric-vehicle components, medical equipment, and
                 water purification. As the renewable energy build-out accelerates, industrial silver demand has
                 grown significantly. <strong className="text-white">Investment demand</strong> — physical coins
                 and bars, ETFs, and futures — drives most of the price volatility. When investors rotate into
