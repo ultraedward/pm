@@ -300,7 +300,7 @@ export default function GoldIraPage() {
           </p>
 
           {/* Trust + disclosure strip */}
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] text-gray-500 pt-1">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-gray-500 pt-1">
             <span>Reviewed {fmtReviewed(LAST_REVIEWED)}</span>
             <span className="text-gray-700">·</span>
             <span>
@@ -329,7 +329,7 @@ export default function GoldIraPage() {
                 <div className="flex items-start justify-between gap-2">
                   <p className="text-sm font-bold text-white">{c.name}</p>
                   {c.moneyMag ? (
-                    <span className="flex-shrink-0 rounded-full border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-[10px] font-semibold text-amber-400 uppercase tracking-wider">
+                    <span className="flex-shrink-0 rounded-full border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-xs font-semibold text-amber-400 uppercase tracking-wider">
                       {c.moneyMag}
                     </span>
                   ) : null}
@@ -355,15 +355,15 @@ export default function GoldIraPage() {
                 </div>
 
                 {/* Best for pill */}
-                <p className="text-[11px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   <span className="text-gray-600 uppercase tracking-wider font-semibold">Best for </span>
                   {c.bestForShort}
                 </p>
 
                 {c.id === "birch" && promoActive && currentPromo && (
                   <div className="rounded-xl border border-amber-500/25 bg-amber-500/[0.07] px-3 py-2 space-y-0.5">
-                    <p className="text-[10px] font-bold text-amber-400 uppercase tracking-wider">{currentPromo.emoji} {currentPromo.headline} · Limited offer</p>
-                    <p className="text-[11px] text-gray-300 leading-snug">{currentPromo.body}</p>
+                    <p className="text-xs font-bold text-amber-400 uppercase tracking-wider">{currentPromo.emoji} {currentPromo.headline} · Limited offer</p>
+                    <p className="text-xs text-gray-300 leading-snug">{currentPromo.body}</p>
                   </div>
                 )}
                 {c.affiliate && COMPANY_CTAS[c.id]?.card && (
@@ -403,7 +403,7 @@ export default function GoldIraPage() {
                     >
                       <span>{c.name.split(" ").slice(0, 2).join(" ")}</span>
                       {c.affiliate && (
-                        <span className="ml-2 inline-flex items-center rounded px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wider" style={{ background: "rgba(0,0,0,0.12)", color: "var(--text-muted)", border: "1px solid rgba(0,0,0,0.1)" }}>
+                        <span className="ml-2 inline-flex items-center rounded px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wider" style={{ background: "rgba(0,0,0,0.12)", color: "var(--text-muted)", border: "1px solid rgba(0,0,0,0.1)" }}>
                           partner
                         </span>
                       )}
@@ -431,7 +431,7 @@ export default function GoldIraPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-gray-600 mt-2">
+          <p className="text-xs text-gray-600 mt-2">
             Fees, minimums and ratings are based on each company&apos;s published information and change over time. Confirm current terms directly with each company before opening an account. Last reviewed {fmtReviewed(LAST_REVIEWED)}.
           </p>
         </div>
@@ -457,7 +457,7 @@ export default function GoldIraPage() {
                 { label: "Money",       value: "Best for Education" },
               ].map(({ label, value }) => (
                 <div key={label} className="rounded-xl border border-white/5 bg-black/30 px-3 py-2 text-center min-w-[80px]">
-                  <p className="text-[10px] text-gray-500 uppercase tracking-wider">{label}</p>
+                  <p className="text-xs text-gray-500 uppercase tracking-wider">{label}</p>
                   <p className="text-xs font-bold text-white mt-0.5">{value}</p>
                 </div>
               ))}
@@ -491,7 +491,7 @@ export default function GoldIraPage() {
                 ].map(({ step, title, desc }) => (
                   <div key={step} className="flex gap-3">
                     <span
-                      className="flex-shrink-0 text-[10px] font-bold flex items-center justify-center mt-0.5"
+                      className="flex-shrink-0 text-xs font-bold flex items-center justify-center mt-0.5"
                       style={{
                         width: 20, height: 20, borderRadius: "50%",
                         background: "rgba(245,158,11,0.1)",
@@ -546,7 +546,7 @@ export default function GoldIraPage() {
                 >
                   Get Augusta&apos;s free Gold &amp; Silver IRA Info Kit →
                 </a>
-                <p className="text-[11px] text-gray-600">Augusta Precious Metals · Paid partner · No commitment required</p>
+                <p className="text-xs text-gray-600">Augusta Precious Metals · Paid partner · No commitment required</p>
               </div>
             )}
           </div>
@@ -572,7 +572,7 @@ export default function GoldIraPage() {
                   { label: "Minimum",    value: "$5,000" },
                 ].map(({ label, value }) => (
                   <div key={label} className="rounded-xl border border-white/5 bg-black/30 px-3 py-2 text-center min-w-[80px]">
-                    <p className="text-[10px] text-gray-500 uppercase tracking-wider">{label}</p>
+                    <p className="text-xs text-gray-500 uppercase tracking-wider">{label}</p>
                     <p className="text-xs font-bold text-white mt-0.5">{value}</p>
                   </div>
                 ))}
@@ -615,12 +615,12 @@ export default function GoldIraPage() {
                   <div className="flex items-center gap-2">
                     <span aria-hidden="true" className="text-base">{currentPromo.emoji}</span>
                     <p className="text-xs font-bold text-amber-400 uppercase tracking-wider">{currentPromo.headline}</p>
-                    <span className="ml-auto text-[10px] font-mono text-amber-500/60">{currentPromo.dateLabel}</span>
+                    <span className="ml-auto text-xs font-mono text-amber-500/60">{currentPromo.dateLabel}</span>
                   </div>
                   <p className="text-sm text-gray-200 leading-relaxed">
                     {currentPromo.body}
                   </p>
-                  <p className="text-[11px] text-gray-500">Available while supplies last · No extra cost · {currentPromo.badge}</p>
+                  <p className="text-xs text-gray-500">Available while supplies last · No extra cost · {currentPromo.badge}</p>
                 </div>
               )}
 
@@ -633,7 +633,7 @@ export default function GoldIraPage() {
                 >
                   {promoActive && currentPromo ? `Claim ${currentPromo.headline} →` : "Get Birch Gold’s free info kit →"}
                 </a>
-                <p className="text-[11px] text-gray-600">Birch Gold Group · Paid partner · No commitment required</p>
+                <p className="text-xs text-gray-600">Birch Gold Group · Paid partner · No commitment required</p>
               </div>
             </div>
           </div>

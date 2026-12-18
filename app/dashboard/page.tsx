@@ -208,7 +208,7 @@ export default async function DashboardPage() {
           >
             <p className="label">Spot Prices</p>
             {spots.gold > 0 && spots.silver > 0 && (
-              <p className="text-[11px] tabular-nums" style={{ color: "var(--text-dim)" }}>
+              <p className="text-xs tabular-nums" style={{ color: "var(--text-dim)" }}>
                 Gold/Silver ratio{" "}
                 <span className="font-bold" style={{ color: "var(--text-muted)" }}>
                   {(spots.gold / spots.silver).toFixed(1)}

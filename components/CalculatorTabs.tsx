@@ -68,7 +68,7 @@ export function CalculatorTabs({ spots }: Props) {
             }}
           >
             <span className="label" style={{ color: tab === t.id ? "var(--text)" : undefined }}>{t.label}</span>
-            <span className="text-[9px] tracking-wide uppercase" style={{ color: "var(--text-dim)" }}>{t.sub}</span>
+            <span className="text-xs tracking-wide uppercase" style={{ color: "var(--text-dim)" }}>{t.sub}</span>
           </button>
         ))}
       </div>

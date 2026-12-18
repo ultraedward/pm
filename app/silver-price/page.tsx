@@ -350,8 +350,8 @@ export default async function SilverPricePage() {
                 <div className="space-y-1.5 min-w-0">
                   <div className="flex items-center gap-2 flex-wrap">
                     <span aria-hidden="true" className="text-base leading-none">{currentPromo.emoji}</span>
-                    <span className="text-[10px] font-bold uppercase tracking-wider" style={{ color: "var(--gold)" }}>{currentPromo.headline}</span>
-                    <span className="text-[10px] font-mono text-amber-500/50">· {currentPromo.dateLabel}</span>
+                    <span className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--gold)" }}>{currentPromo.headline}</span>
+                    <span className="text-xs font-mono text-amber-500/50">· {currentPromo.dateLabel}</span>
                   </div>
                   <p className="text-sm font-semibold text-white leading-snug">
                     {currentPromo.body}
@@ -362,7 +362,7 @@ export default async function SilverPricePage() {
                 </div>
                 <span className="flex-shrink-0 self-center text-sm font-bold link-gold">→</span>
               </div>
-              <p className="mt-3 text-[10px] text-gray-600">Birch Gold Group · Paid partner · No commitment required</p>
+              <p className="mt-3 text-xs text-gray-600">Birch Gold Group · Paid partner · No commitment required</p>
             </a>
           </div>
         </section>

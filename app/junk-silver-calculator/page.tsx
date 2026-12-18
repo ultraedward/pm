@@ -254,7 +254,7 @@ export default async function JunkSilverCalculatorPage() {
               <h2 className="text-base font-bold text-white">Today&apos;s US junk silver melt values</h2>
               <div className="border overflow-hidden" style={{ borderColor: "var(--border)" }}>
                 <div
-                  className="grid px-5 py-2.5 border-b text-[10px] font-bold uppercase tracking-widest text-gray-600"
+                  className="grid px-5 py-2.5 border-b text-xs font-bold uppercase tracking-widest text-gray-600"
                   style={{ gridTemplateColumns: "1fr auto auto", borderColor: "var(--border)", background: "rgba(0,0,0,0.3)" }}
                 >
                   <span>Coin / amount</span>
@@ -290,7 +290,7 @@ export default async function JunkSilverCalculatorPage() {
               <p className="text-xs text-gray-600">Canadian dimes, quarters, halves, and dollars minted before 1968 are 80% silver.</p>
               <div className="border overflow-hidden" style={{ borderColor: "var(--border)" }}>
                 <div
-                  className="grid px-5 py-2.5 border-b text-[10px] font-bold uppercase tracking-widest text-gray-600"
+                  className="grid px-5 py-2.5 border-b text-xs font-bold uppercase tracking-widest text-gray-600"
                   style={{ gridTemplateColumns: "1fr auto auto", borderColor: "var(--border)", background: "rgba(0,0,0,0.3)" }}
                 >
                   <span>Coin / amount</span>
@@ -342,7 +342,7 @@ export default async function JunkSilverCalculatorPage() {
             style={{ borderColor: "var(--border)", background: "rgba(0,0,0,0.15)" }}
           >
             <div className="flex-1 min-w-0">
-              <p className="text-[10px] font-bold uppercase tracking-widest text-gray-600 mb-1">Guide</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-gray-600 mb-1">Guide</p>
               <p className="text-sm font-bold text-white group-hover:[color:var(--gold)] transition-colors leading-snug">
                 The Complete Guide to Buying Junk Silver Coins →
               </p>

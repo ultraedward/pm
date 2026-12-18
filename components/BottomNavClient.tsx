@@ -89,7 +89,7 @@ export function BottomNavClient() {
               )}
               {/* SVG icon is decorative — the visible text label below carries the name */}
               <span aria-hidden="true">{icon}</span>
-              <span className="text-[10px] font-semibold uppercase tracking-wider">
+              <span className="text-xs font-semibold uppercase tracking-wider">
                 {label}
               </span>
             </Link>

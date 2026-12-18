@@ -113,7 +113,7 @@ function PriceTile({ metal, data }: { metal: Metal; data: MetalData }) {
           <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ backgroundColor: dot }} />
           <span className="label">{label}</span>
         </div>
-        <span aria-hidden="true" className="text-[10px] font-mono tracking-widest" style={{ color: "var(--text-dim)" }}>{symbol}</span>
+        <span aria-hidden="true" className="text-xs font-mono tracking-widest" style={{ color: "var(--text-dim)" }}>{symbol}</span>
       </div>
 
       <div>
@@ -151,11 +151,11 @@ function PriceTile({ metal, data }: { metal: Metal; data: MetalData }) {
             />
           </div>
           <div className="flex items-center justify-between">
-            <span className="text-[10px] tabular-nums" style={{ color: "var(--text-dim)" }}>
+            <span className="text-xs tabular-nums" style={{ color: "var(--text-dim)" }}>
               ${data.week52Low.toLocaleString(undefined, { maximumFractionDigits: 0 })}
             </span>
             <span className="label">52W</span>
-            <span className="text-[10px] tabular-nums" style={{ color: "var(--text-dim)" }}>
+            <span className="text-xs tabular-nums" style={{ color: "var(--text-dim)" }}>
               ${data.week52High.toLocaleString(undefined, { maximumFractionDigits: 0 })}
             </span>
           </div>
@@ -341,7 +341,7 @@ export default async function HomePage() {
                       </span>
                     )}
                     {data.percentChange != null && (
-                      <span className={`text-[11px] font-semibold tabular-nums ${isUp ? "text-emerald-400" : "text-red-400"}`}>
+                      <span className={`text-xs font-semibold tabular-nums ${isUp ? "text-emerald-400" : "text-red-400"}`}>
                         {isUp ? "▲" : "▼"}{Math.abs(data.percentChange).toFixed(2)}%
                       </span>
                     )}
@@ -381,7 +381,7 @@ export default async function HomePage() {
                   className="absolute left-0 top-0 bottom-0 w-[2px] opacity-0 group-hover:opacity-100 transition-opacity duration-200"
                   style={{ background: "var(--gold)" }}
                 />
-                <p className="text-[10px] font-black uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>
+                <p className="text-xs font-black uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>
                   0{i + 1}
                 </p>
                 <p className="text-sm font-bold text-white transition-colors duration-150" style={{ transition: "color 0.15s ease" }}
@@ -392,7 +392,7 @@ export default async function HomePage() {
                 <p className="text-xs leading-relaxed flex-1" style={{ color: "var(--text-muted)" }}>
                   {body}
                 </p>
-                <p className="text-[11px] group-hover:[color:var(--gold)] transition-colors duration-150" style={{ color: "var(--text-muted)" }}>
+                <p className="text-xs group-hover:[color:var(--gold)] transition-colors duration-150" style={{ color: "var(--text-muted)" }}>
                   Explore →
                 </p>
               </Link>
@@ -414,7 +414,7 @@ export default async function HomePage() {
                   </span>
                   <span className="text-xs group-hover:[color:var(--gold)] transition-colors duration-150" style={{ color: "var(--text-muted)" }}>→</span>
                 </div>
-                <p className="text-[11px] leading-relaxed" style={{ color: "var(--text-muted)" }}>{body}</p>
+                <p className="text-xs leading-relaxed" style={{ color: "var(--text-muted)" }}>{body}</p>
               </Link>
             ))}
           </div>
@@ -453,10 +453,10 @@ export default async function HomePage() {
           <div className="px-7 py-4 border-b flex items-center justify-between" style={{ borderColor: "var(--border)" }}>
             <p className="label">Today&apos;s spot prices</p>
             <div className="flex items-center gap-4">
-              <Link href="/gold-price"      className="link-gold text-[11px]">Gold →</Link>
-              <Link href="/silver-price"    className="link-gold text-[11px]">Silver →</Link>
-              <Link href="/platinum-price"  className="link-gold text-[11px] hidden sm:inline">Platinum →</Link>
-              <Link href="/palladium-price" className="link-gold text-[11px] hidden sm:inline">Palladium →</Link>
+              <Link href="/gold-price"      className="link-gold text-xs">Gold →</Link>
+              <Link href="/silver-price"    className="link-gold text-xs">Silver →</Link>
+              <Link href="/platinum-price"  className="link-gold text-xs hidden sm:inline">Platinum →</Link>
+              <Link href="/palladium-price" className="link-gold text-xs hidden sm:inline">Palladium →</Link>
             </div>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 divide-x divide-y sm:divide-y-0 divide-white/[0.06]">
@@ -471,7 +471,7 @@ export default async function HomePage() {
           </div>
           <div className="border-t px-7 py-3 flex items-center justify-between" style={{ borderColor: "var(--border)" }}>
             <span className="label">Spot prices · 30-day trend</span>
-            <span className="text-[10px] tracking-wide uppercase" style={{ color: "var(--text-dim)" }}>{formatUpdated(lastUpdated)}</span>
+            <span className="text-xs tracking-wide uppercase" style={{ color: "var(--text-dim)" }}>{formatUpdated(lastUpdated)}</span>
           </div>
         </div>
       </section>
@@ -511,7 +511,7 @@ export default async function HomePage() {
         <div className="mx-auto max-w-6xl space-y-6">
           <div className="flex items-baseline justify-between">
             <p className="label">Guides</p>
-            <Link href="/blog" className="text-[11px] font-bold uppercase tracking-widest transition-colors link-gold">All guides →</Link>
+            <Link href="/blog" className="text-xs font-bold uppercase tracking-widest transition-colors link-gold">All guides →</Link>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Link
@@ -519,7 +519,7 @@ export default async function HomePage() {
               className="group border p-5 transition-colors hover:border-white/20"
               style={{ borderColor: "var(--border)", background: "rgba(255,255,255,0.02)" }}
             >
-              <p className="text-[10px] font-bold uppercase tracking-widest mb-2" style={{ color: "var(--text-dim)" }}>Buying guide</p>
+              <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: "var(--text-dim)" }}>Buying guide</p>
               <p className="text-sm font-bold text-white group-hover:[color:var(--gold)] transition-colors leading-snug mb-1">
                 The Complete Guide to Buying Junk Silver Coins →
               </p>
@@ -532,7 +532,7 @@ export default async function HomePage() {
               className="group border p-5 transition-colors hover:border-white/20"
               style={{ borderColor: "var(--border)", background: "rgba(255,255,255,0.02)" }}
             >
-              <p className="text-[10px] font-bold uppercase tracking-widest mb-2" style={{ color: "var(--text-dim)" }}>Reference</p>
+              <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: "var(--text-dim)" }}>Reference</p>
               <p className="text-sm font-bold text-white group-hover:[color:var(--gold)] transition-colors leading-snug mb-1">
                 Coin Melt Value: What Your Gold & Silver Coins Are Really Worth →
               </p>

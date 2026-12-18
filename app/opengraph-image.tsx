@@ -165,7 +165,7 @@ export default async function OGImage() {
                   />
                   <span
                     style={{
-                      fontSize: "10px",
+                      fontSize: "13px",
                       fontWeight: 700,
                       letterSpacing: "0.14em",
                       color: "rgba(255,255,255,0.35)",
@@ -224,7 +224,7 @@ export default async function OGImage() {
                 )}
                 <span
                   style={{
-                    fontSize: "12px",
+                    fontSize: "13px",
                     fontWeight: 600,
                     color: "rgba(255,255,255,0.28)",
                     letterSpacing: "0.05em",

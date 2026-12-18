@@ -171,7 +171,7 @@ export function MetalPriceChart({ metal, livePrice, isPro = false }: Props) {
                 scale="time"
                 domain={["dataMin", "dataMax"]}
                 tickFormatter={fmtDate}
-                tick={{ fontSize: 10, fill: "#4b5563" }}
+                tick={{ fontSize: 13, fill: "#4b5563" }}
                 axisLine={false}
                 tickLine={false}
                 interval="preserveStartEnd"
@@ -180,7 +180,7 @@ export function MetalPriceChart({ metal, livePrice, isPro = false }: Props) {
               <YAxis
                 domain={["auto", "auto"]}
                 tickFormatter={(v) => `$${v.toFixed(0)}`}
-                tick={{ fontSize: 10, fill: "#4b5563" }}
+                tick={{ fontSize: 13, fill: "#4b5563" }}
                 axisLine={false}
                 tickLine={false}
                 width={52}
@@ -214,7 +214,7 @@ export function MetalPriceChart({ metal, livePrice, isPro = false }: Props) {
               className="rounded-xl border p-3 space-y-0.5"
               style={{ borderColor: "var(--border)", background: "rgba(0,0,0,0.2)" }}
             >
-              <p className="text-[10px] uppercase tracking-widest text-gray-600">{label}</p>
+              <p className="text-xs uppercase tracking-widest text-gray-600">{label}</p>
               <p
                 className="text-sm font-black tabular-nums"
                 style={{ color: accent ? (up ? "var(--color-up)" : "var(--color-down)") : "var(--text)" }}

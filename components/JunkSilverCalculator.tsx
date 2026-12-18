@@ -125,9 +125,9 @@ export function JunkSilverCalculator({ silverSpot }: Props) {
               background: "rgba(0,0,0,0.3)",
             }}
           >
-            <span className="text-[10px] font-bold uppercase tracking-widest text-gray-600">Coin type</span>
-            <span className="text-[10px] font-bold uppercase tracking-widest text-gray-600 text-right pr-4">Melt / coin</span>
-            <span className="text-[10px] font-bold uppercase tracking-widest text-gray-600 text-center w-14">Qty</span>
+            <span className="text-xs font-bold uppercase tracking-widest text-gray-600">Coin type</span>
+            <span className="text-xs font-bold uppercase tracking-widest text-gray-600 text-right pr-4">Melt / coin</span>
+            <span className="text-xs font-bold uppercase tracking-widest text-gray-600 text-center w-14">Qty</span>
           </div>
 
           {/* Rows — US coins */}
@@ -191,7 +191,7 @@ export function JunkSilverCalculator({ silverSpot }: Props) {
               className="px-5 py-2"
               style={{ background: "rgba(0,0,0,0.3)", borderColor: "var(--border)" }}
             >
-              <p className="text-[10px] font-bold uppercase tracking-widest text-gray-600">
+              <p className="text-xs font-bold uppercase tracking-widest text-gray-600">
                 Canadian silver · pre-1968 · 80%
               </p>
             </div>

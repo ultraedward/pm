@@ -176,7 +176,7 @@ export default async function ComparePage() {
                   reference so the user can sanity-check us in one click)
                 • Dealer premiums are hand-verified, with the actual date
                   rather than a vague "regularly updated" claim. */}
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] text-gray-500 pt-1">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-gray-500 pt-1">
             <span className="inline-flex items-center gap-1.5">
               <span
                 aria-hidden
@@ -202,7 +202,7 @@ export default async function ComparePage() {
           </div>
           {premiumsStale && (
             <p
-              className="text-[11px] leading-relaxed pt-1"
+              className="text-xs leading-relaxed pt-1"
               style={{ color: "#d4a017" }}
               role="note"
             >

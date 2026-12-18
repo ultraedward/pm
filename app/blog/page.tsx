@@ -136,7 +136,7 @@ export default function BlogIndexPage() {
                   {article.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-full"
+                      className="text-xs font-bold uppercase tracking-widest px-2 py-0.5 rounded-full"
                       style={{ background: "rgba(255,255,255,0.06)", color: "rgba(255,255,255,0.4)" }}
                     >
                       {tag}
@@ -165,7 +165,7 @@ export default function BlogIndexPage() {
         {/* ── Related tools ────────────────────────────────────────── */}
         <section className="border-t px-4 sm:px-6 py-12" style={{ borderColor: "var(--border)" }}>
           <div className="mx-auto max-w-2xl">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-gray-600 mb-5">
+            <p className="text-xs font-bold uppercase tracking-widest text-gray-600 mb-5">
               Related tools
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">

@@ -151,13 +151,13 @@ export function PricingClient({ isPro, isLoggedIn }: Props) {
             ) : isLoggedIn ? (
               <form action="/api/billing/checkout" method="POST">
                 <input type="hidden" name="interval" value={annual ? "year" : "month"} />
-                <button type="submit" className="btn-gold w-full py-2.5 text-[10px]">
+                <button type="submit" className="btn-gold w-full py-2.5 text-xs">
                   Upgrade to Pro
                 </button>
               </form>
             ) : (
               <>
-                <Link href="/login" className="btn-gold block text-center py-2.5 text-[10px]">
+                <Link href="/login" className="btn-gold block text-center py-2.5 text-xs">
                   Start free — 7-day trial
                 </Link>
                 <p className="text-center text-xs mt-2" style={{ color: "var(--text-muted)" }}>No credit card required</p>

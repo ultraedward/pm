@@ -44,19 +44,19 @@ export function America250Banner({ subId = "banner" }: Props) {
         <div className="flex items-center gap-2 sm:gap-3 flex-wrap min-w-0">
           <span aria-hidden="true" className="text-base leading-none flex-shrink-0">{promo.emoji}</span>
 
-          <span className="text-[11px] sm:text-xs font-bold tracking-wide whitespace-nowrap" style={{ color: "#ffffff" }}>
+          <span className="text-xs sm:text-xs font-bold tracking-wide whitespace-nowrap" style={{ color: "#ffffff" }}>
             {promo.headline}
           </span>
 
-          <span aria-hidden="true" className="hidden sm:inline text-[10px]" style={{ color: "#aaaaaa" }}>·</span>
+          <span aria-hidden="true" className="hidden sm:inline text-xs" style={{ color: "#aaaaaa" }}>·</span>
 
-          <span className="hidden sm:inline text-[11px] leading-snug" style={{ color: "#eeeeee" }}>
+          <span className="hidden sm:inline text-xs leading-snug" style={{ color: "#eeeeee" }}>
             Free silver round with every $10K at Birch Gold
           </span>
 
-          <span aria-hidden="true" className="hidden md:inline text-[10px]" style={{ color: "#aaaaaa" }}>·</span>
+          <span aria-hidden="true" className="hidden md:inline text-xs" style={{ color: "#aaaaaa" }}>·</span>
 
-          <span className="hidden md:inline text-[10px] font-mono tracking-wider" style={{ color: "#fbbf24" }}>
+          <span className="hidden md:inline text-xs font-mono tracking-wider" style={{ color: "#fbbf24" }}>
             {promo.dateLabel}
           </span>
         </div>
@@ -66,7 +66,7 @@ export function America250Banner({ subId = "banner" }: Props) {
           href={url}
           target="_blank"
           rel="noopener noreferrer sponsored"
-          className="flex-shrink-0 rounded-full border border-amber-500/35 bg-amber-500/10 px-3.5 py-1.5 text-[11px] font-bold text-amber-400 hover:bg-amber-500/20 hover:text-amber-300 transition-all whitespace-nowrap"
+          className="flex-shrink-0 rounded-full border border-amber-500/35 bg-amber-500/10 px-3.5 py-1.5 text-xs font-bold text-amber-400 hover:bg-amber-500/20 hover:text-amber-300 transition-all whitespace-nowrap"
         >
           Get details →
         </a>

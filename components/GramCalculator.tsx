@@ -98,7 +98,7 @@ export function GramCalculator({ spots }: Props) {
                 {isCustom ? `${customPct || 0}% pure` : purityObj.label}{" "}
                 · {(pureOz * 31.1035).toFixed(3)}g pure {metal}
               </p>
-              <p aria-hidden="true" className="text-[10px] text-gray-700 tabular-nums">
+              <p aria-hidden="true" className="text-xs text-gray-700 tabular-nums">
                 Spot {fmt(spotPrice)} / troy oz
               </p>
             </div>
@@ -193,7 +193,7 @@ export function GramCalculator({ spots }: Props) {
             >
               <span className="block text-xs font-bold">{k.label}</span>
               {k.pct && (
-                <span aria-hidden="true" className="block text-[10px] opacity-60 mt-0.5">{k.pct}</span>
+                <span aria-hidden="true" className="block text-xs opacity-60 mt-0.5">{k.pct}</span>
               )}
             </button>
           ))}

@@ -185,7 +185,7 @@ export default function CompareClient({ spots, available, premiums }: Props) {
                       </span>
                     )}
                   </div>
-                  <p className="text-[11px] tabular-nums mt-0.5" style={{ color: "var(--text-muted)" }}>
+                  <p className="text-xs tabular-nums mt-0.5" style={{ color: "var(--text-muted)" }}>
                     spot + {fmtUSD(r.premium)} premium
                     <a
                       href={`mailto:hello@lode.rocks?subject=${encodeURIComponent(
@@ -214,7 +214,7 @@ export default function CompareClient({ spots, available, premiums }: Props) {
                   href={r.trackedUrl}
                   target="_blank"
                   rel="noopener noreferrer sponsored"
-                  className={`hidden sm:inline-flex items-center justify-center px-4 py-2 text-[10px] font-black tracking-widest uppercase transition-colors ${
+                  className={`hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-black tracking-widest uppercase transition-colors ${
                     isBest ? "btn-gold" : "btn-ghost"
                   }`}
                   aria-label={`View ${coin.label} at ${r.dealerName}`}
@@ -227,7 +227,7 @@ export default function CompareClient({ spots, available, premiums }: Props) {
                   href={r.trackedUrl}
                   target="_blank"
                   rel="noopener noreferrer sponsored"
-                  className="sm:hidden col-span-2 text-[11px] font-bold tracking-wide link-gold"
+                  className="sm:hidden col-span-2 text-xs font-bold tracking-wide link-gold"
                   aria-label={`View ${coin.label} at ${r.dealerName}`}
                 >
                   View at {r.dealerName} →
@@ -239,7 +239,7 @@ export default function CompareClient({ spots, available, premiums }: Props) {
       </div>
 
       {/* Footnote */}
-      <p className="text-[11px] leading-relaxed max-w-md" style={{ color: "var(--text-dim)" }}>
+      <p className="text-xs leading-relaxed max-w-md" style={{ color: "var(--text-dim)" }}>
         Spot prices refresh daily. Dealer premiums shown are typical single-piece
         list prices; bulk and wire-transfer discounts may apply at checkout.{" "}
         <Link href="/#calculator" className="underline hover:text-gray-400 transition-colors">

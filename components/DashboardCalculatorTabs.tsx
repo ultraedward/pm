@@ -42,7 +42,7 @@ export function DashboardCalculatorTabs({ spots }: Props) {
               : { color: "var(--text-muted)" }}
           >
             <span>{t.label}</span>
-            <span className="text-[10px] font-normal opacity-70">{t.sub}</span>
+            <span className="text-xs font-normal opacity-70">{t.sub}</span>
           </button>
         ))}
       </div>

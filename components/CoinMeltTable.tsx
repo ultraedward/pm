@@ -101,7 +101,7 @@ export function CoinMeltTable({ spots, updatedAt }: Props) {
             </div>
           ))}
         </div>
-        <span className="text-[10px] text-gray-700 tabular-nums shrink-0">{fmtAge(updatedAt)}</span>
+        <span className="text-xs text-gray-700 tabular-nums shrink-0">{fmtAge(updatedAt)}</span>
       </div>
 
       {/* ── Metal tabs ─────────────────────────────────────────── */}
@@ -136,9 +136,9 @@ export function CoinMeltTable({ spots, updatedAt }: Props) {
             background: "rgba(0,0,0,0.3)",
           }}
         >
-          <span className="text-[10px] font-bold uppercase tracking-widest text-gray-600">Coin</span>
-          <span className="text-[10px] font-bold uppercase tracking-widest text-gray-600 text-right pr-4">Melt value</span>
-          <span className="text-[10px] font-bold uppercase tracking-widest text-gray-600 text-center w-14">Qty</span>
+          <span className="text-xs font-bold uppercase tracking-widest text-gray-600">Coin</span>
+          <span className="text-xs font-bold uppercase tracking-widest text-gray-600 text-right pr-4">Melt value</span>
+          <span className="text-xs font-bold uppercase tracking-widest text-gray-600 text-center w-14">Qty</span>
         </div>
 
         {/* Coin rows */}

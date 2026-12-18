@@ -221,13 +221,13 @@ export function ChartsClient({ isPro = false }: { isPro?: boolean }) {
               <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.04)" />
               <XAxis
                 dataKey="label"
-                tick={{ fill: "#6b7280", fontSize: 11 }}
+                tick={{ fill: "#6b7280", fontSize: 13 }}
                 tickLine={false}
                 axisLine={{ stroke: "rgba(255,255,255,0.08)" }}
                 interval="preserveStartEnd"
               />
               <YAxis
-                tick={{ fill: "#6b7280", fontSize: 11 }}
+                tick={{ fill: "#6b7280", fontSize: 13 }}
                 tickLine={false}
                 axisLine={false}
                 tickFormatter={multiMode ? (v) => `${v >= 0 ? "+" : ""}${v.toFixed(1)}%` : (v) => `$${v.toLocaleString()}`}
@@ -245,10 +245,10 @@ export function ChartsClient({ isPro = false }: { isPro?: boolean }) {
                   multiMode ? fmtPct(value) : fmtPrice(value),
                   name.charAt(0).toUpperCase() + name.slice(1),
                 ]}
-                labelStyle={{ color: "#6b7280", marginBottom: "6px", fontSize: "11px" }}
+                labelStyle={{ color: "#6b7280", marginBottom: "6px", fontSize: "13px" }}
               />
               <Legend
-                wrapperStyle={{ paddingTop: "20px", color: "#6b7280", fontSize: "12px" }}
+                wrapperStyle={{ paddingTop: "20px", color: "#6b7280", fontSize: "13px" }}
                 formatter={(value) => value.charAt(0).toUpperCase() + value.slice(1)}
               />
               {availableMetals.map((metal) =>

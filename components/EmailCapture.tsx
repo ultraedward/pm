@@ -66,7 +66,7 @@ export function EmailCapture({ source }: { source: string }) {
         <button
           type="submit"
           disabled={state === "loading"}
-          className="btn-gold px-5 py-2.5 text-[10px] disabled:opacity-60 whitespace-nowrap"
+          className="btn-gold px-5 py-2.5 text-xs disabled:opacity-60 whitespace-nowrap"
         >
           {state === "loading" ? (
             <><span aria-hidden="true">…</span><span className="sr-only">Subscribing…</span></>

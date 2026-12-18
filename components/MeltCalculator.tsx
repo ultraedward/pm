@@ -106,7 +106,7 @@ export function MeltCalculator({ spots }: Props) {
                   <span className="h-2 w-2 rounded-full flex-shrink-0" style={{ backgroundColor: dot }} />
                   <span className="text-xs font-bold uppercase tracking-widest text-gray-500">{label}</span>
                   {metal === "silver" && (
-                    <span className="text-[10px] text-gray-600">· pre-1965</span>
+                    <span className="text-xs text-gray-600">· pre-1965</span>
                   )}
                 </div>
                 {hasValue && (
@@ -122,7 +122,7 @@ export function MeltCalculator({ spots }: Props) {
                   <div key={coin.id} className="flex items-center gap-3">
                     <div className="flex-1 min-w-0">
                       <p className="text-xs font-medium text-gray-300 leading-tight truncate">{coin.label}</p>
-                      <p className="text-[10px] text-gray-600 tabular-nums">{coin.oz} troy oz</p>
+                      <p className="text-xs text-gray-600 tabular-nums">{coin.oz} troy oz</p>
                     </div>
                     <input
                       type="number"
@@ -141,7 +141,7 @@ export function MeltCalculator({ spots }: Props) {
 
               {/* Spot reference */}
               {spots[metal] > 0 && (
-                <p className="text-[10px] tabular-nums mt-auto pt-1 border-t" style={{ color: "var(--text-dim)", borderColor: "rgba(255,255,255,0.04)" }}>
+                <p className="text-xs tabular-nums mt-auto pt-1 border-t" style={{ color: "var(--text-dim)", borderColor: "rgba(255,255,255,0.04)" }}>
                   Spot: {fmt(spots[metal])} / oz
                 </p>
               )}

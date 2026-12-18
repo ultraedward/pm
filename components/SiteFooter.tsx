@@ -25,14 +25,14 @@ export async function SiteFooter() {
               "No ad networks",
               "No data sales",
             ].map((item) => (
-              <span key={item} className="inline-flex items-center gap-1.5 text-[11px]" style={{ color: "var(--text-muted)" }}>
+              <span key={item} className="inline-flex items-center gap-1.5 text-xs" style={{ color: "var(--text-muted)" }}>
                 <span aria-hidden className="text-emerald-500">✓</span>
                 {item}
               </span>
             ))}
             <Link
               href="/methodology"
-              className="text-[11px] underline underline-offset-2 transition-colors hover:text-white"
+              className="text-xs underline underline-offset-2 transition-colors hover:text-white"
               style={{ color: "var(--text-muted)", textDecorationColor: "var(--border-strong)" }}
             >
               Methodology
@@ -44,7 +44,7 @@ export async function SiteFooter() {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pb-2">
           {/* Spot prices */}
           <div className="space-y-2">
-            <p className="text-[10px] font-bold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Spot Prices</p>
+            <p className="text-xs font-bold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Spot Prices</p>
             {[
               { href: "/gold-price",      label: "Gold Price"      },
               { href: "/silver-price",    label: "Silver Price"    },
@@ -59,7 +59,7 @@ export async function SiteFooter() {
 
           {/* Tools */}
           <div className="space-y-2">
-            <p className="text-[10px] font-bold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Tools</p>
+            <p className="text-xs font-bold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Tools</p>
             {[
               { href: "/compare",              label: "Compare Dealers"    },
               { href: "/coin-melt-calculator", label: "Coin Melt Value"    },
@@ -74,7 +74,7 @@ export async function SiteFooter() {
 
           {/* Investing */}
           <div className="space-y-2">
-            <p className="text-[10px] font-bold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Investing</p>
+            <p className="text-xs font-bold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Investing</p>
             {[
               { href: "/gold-ira",          label: "Gold IRA Guide"      },
               { href: "/gold-price-alerts", label: "Price Alerts"        },
@@ -89,7 +89,7 @@ export async function SiteFooter() {
 
           {/* Company */}
           <div className="space-y-2">
-            <p className="text-[10px] font-bold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Company</p>
+            <p className="text-xs font-bold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Company</p>
             {[
               { href: "/pricing",     label: "Pricing"     },
               { href: "/about",       label: "About"       },
@@ -133,7 +133,7 @@ export async function SiteFooter() {
             <Link
               key={href}
               href={href}
-              className="text-[10px] font-medium uppercase tracking-wider transition-colors hover:text-white"
+              className="text-xs font-medium uppercase tracking-wider transition-colors hover:text-white"
               style={{ color: "var(--text-dim)" }}
             >
               {label}
