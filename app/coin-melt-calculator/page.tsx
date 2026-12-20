@@ -10,6 +10,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { CoinMeltTable } from "@/components/CoinMeltTable";
 import { EmailCapture } from "@/components/EmailCapture";
 import { fetchAllSpotPrices } from "@/lib/prices/fetchSpotPrices";
+import { COIN_PAGES } from "@/lib/coinSpecs";
 
 export const metadata: Metadata = {
   title: "Silver Coin Melt Value Calculator — Dimes, Quarters, Dollars & Eagles",
@@ -338,6 +339,20 @@ export default async function CoinMeltCalculatorPage() {
             </div>
           </div>
         )}
+      </section>
+
+      {/* ── Per-coin melt value pages (internal links for crawl + topical authority) ── */}
+      <section className="border-t px-4 sm:px-6 py-10" style={{ borderColor: "var(--border)" }}>
+        <div className="mx-auto max-w-2xl space-y-4">
+          <h2 className="text-base font-black text-white tracking-tight">Melt value by coin</h2>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+            {COIN_PAGES.map((c) => (
+              <li key={c.slug}>
+                <Link href={`/coin-melt-value/${c.slug}`} className="link-gold">{c.name} melt value</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <SiteFooter />

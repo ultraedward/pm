@@ -1,43 +1,55 @@
 import type { MetadataRoute } from "next";
+import { fetchAllSpotPrices } from "@/lib/prices/fetchSpotPrices";
+import { COIN_PAGES } from "@/lib/coinSpecs";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = "https://lode.rocks";
+
+  // lastmod for price-driven pages = when the price data actually last changed
+  // (not "now" on every request, which makes Google distrust lastmod).
+  let priceUpdated: Date | undefined;
+  try {
+    const { fetchedAt } = await fetchAllSpotPrices();
+    priceUpdated = fetchedAt ? new Date(fetchedAt) : undefined;
+  } catch {
+    priceUpdated = undefined;
+  }
 
   return [
     // Dynamic pages — prices change continuously
     {
       url: base,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 1,
     },
     {
       url: `${base}/gram`,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 0.9,
     },
     {
       url: `${base}/coin-melt-calculator`,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 0.9,
     },
     {
       url: `${base}/junk-silver-calculator`,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 0.9,
     },
     {
       url: `${base}/silver-price`,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 1.0,
     },
     {
       url: `${base}/compare`,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 0.9,
     },
@@ -77,19 +89,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Metal price detail pages — highest-volume searches
     {
       url: `${base}/gold-price`,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 1.0,
     },
     {
       url: `${base}/platinum-price`,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 0.95,
     },
     {
       url: `${base}/palladium-price`,
-      lastModified: new Date(),
+      lastModified: priceUpdated,
       changeFrequency: "hourly",
       priority: 0.9,
     },
@@ -119,6 +131,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    // Per-coin melt value pages — long-tail "[coin] melt value" queries
+    ...COIN_PAGES.map((c) => ({
+      url: `${base}/coin-melt-value/${c.slug}`,
+      lastModified: priceUpdated,
+      changeFrequency: "daily" as const,
+      priority: 0.7,
+    })),
     // Legal + contact pages — rarely change
     {
       url: `${base}/contact`,
