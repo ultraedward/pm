@@ -194,6 +194,21 @@ export default async function DashboardPage() {
           </Link>
         </div>
 
+        {/* Year-end recap (shown through January) */}
+        {new Date().getMonth() === 11 || new Date().getMonth() === 0 ? (
+          <Link
+            href="/wrapped"
+            className="flex items-center justify-between gap-3 rounded-2xl border p-4 transition-colors hover:bg-white/5"
+            style={{ borderColor: "rgba(212,175,55,0.35)", background: "rgba(212,175,55,0.05)" }}
+          >
+            <span>
+              <span className="label block mb-1">New</span>
+              <span className="text-base font-bold">Your 2026 in metals — see your year in review</span>
+            </span>
+            <span style={{ color: "var(--gold-bright)" }} aria-hidden>→</span>
+          </Link>
+        ) : null}
+
         {/* Onboarding banner — shown until user sets their first alert */}
         {alertCount === 0 && <OnboardingBanner />}
 

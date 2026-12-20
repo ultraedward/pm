@@ -10,14 +10,14 @@ export const metadata = {
   openGraph: {
     title: "About Lode — Independent Precious Metals Price Tracker",
     description:
-      "An independent precious metals price tracker built for people who hold physical metal. No dealer affiliation, no ads.",
+      "An independent precious metals price tracker built for people who hold physical metal. Independent rankings; dealer links may earn Lode a commission, disclosed on every page.",
     url: "https://lode.rocks/about",
   },
   twitter: {
     card: "summary_large_image",
     title: "About Lode — Independent Precious Metals Price Tracker",
     description:
-      "An independent precious metals price tracker built for people who hold physical metal. No dealer affiliation, no ads.",
+      "An independent precious metals price tracker built for people who hold physical metal. Independent rankings; dealer links may earn Lode a commission, disclosed on every page.",
   },
 };
 
